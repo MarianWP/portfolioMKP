@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Навчальне портфоліо</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <p class="brand">Навчальне портфоліо</p>
+        <button id="menuButton" class="menu-button" type="button" aria-controls="siteNav"
+            aria-expanded="false">Меню</button>
+        <nav id="siteNav" aria-label="Головна навігація">
+            <a href="index.html">Головна</a>
+            <a href="about.html">Про автора</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <button id="themeButton" type="button" aria-pressed="false">Змінити тему</button>
+    </header>
+    <main class="container">
+        <h1>Моє навчальне портфоліо</h1>
+        <p>Приклад сайту для навчання веб-програмування.</p>
+        <p>HTML задає зміст, CSS оформлення,
+            а JavaScript додає реакцію на дії користувача.</p>
+        <section aria-labelledby="worksTitle">
+            <h2 id="worksTitle">Навчальні роботи</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Перша сторінка</h3>
+                    <p>Заголовок, текст і посилання у HTML.</p>
+                    <a href="about.html">Про роботу</a>
+                </article>
+                <article class="card">
+                    <h3>Оформлення</h3>
+                    <p>Картки й адаптивне розміщення у CSS.</p>
+                    <a href="gallery.html">Переглянути галерею</a>
+                </article>
+                <article class="card">
+                    <h3>Інтерактивність</h3>
+                    <p>Кнопка у верхній частині змінює тему.</p>
+                    <a href="about.html#demoForm">Навчальна форма</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="container">
+        <p>Демонстраційний навчальний проєкт</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея робіт</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <p class="brand">Навчальне портфоліо</p>
+        <button id="menuButton" class="menu-button" type="button" aria-controls="siteNav"
+            aria-expanded="false">Меню</button>
+        <nav id="siteNav" aria-label="Головна навігація">
+            <a href="index.html">Головна</a>
+            <a href="about.html">Про автора</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <button id="themeButton" type="button" aria-pressed="false">Змінити тему</button>
+    </header>
+    <main class="container">
+        <h1>Галерея навчальних робіт</h1>
+        <p>Авторські демонстраційні зразки для занять.</p>
+        <div class="grid">
+            <article class="card">
+                <img src="assets/project.svg" width="600" height="360"
+                    alt="Схематичний макет вебсторінки з трьома картками">
+                <h2>Структура сторінки</h2>
+                <p>Зразок розміщення заголовка й блоків.</p>
+            </article>
+            <article class="card">
+                <h2>Адаптивна сітка</h2>
+                <p>Звузьте вікно й перевірте перенесення карток.</p>
+            </article>
+            <article class="card">
+                <h2>Зміна теми</h2>
+                <p>Натисніть кнопку та поясніть роботу класу dark.</p>
+            </article>
+        </div>
+    </main>
+    <footer class="container">
+        <p>Демонстраційний навчальний проєкт</p>
+    </footer>
+</body>
+
+</html>

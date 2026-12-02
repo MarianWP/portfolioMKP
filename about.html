@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Про автора</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="container">
+        <p class="brand">Навчальне портфоліо</p>
+        <button id="menuButton" class="menu-button" type="button" aria-controls="siteNav"
+            aria-expanded="false">Меню</button>
+        <nav id="siteNav" aria-label="Головна навігація">
+            <a href="index.html">Головна</a>
+            <a href="about.html">Про автора</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <button id="themeButton" type="button" aria-pressed="false">Змінити тему</button>
+    </header>
+    <main class="container">
+        <h1>Про автора навчального проєкту</h1>
+        <p>Цей зразок створено для вивчення основ HTML,
+            CSS і JavaScript. Текст можна замінити власним.</p>
+        <p>Навігація поєднує три сторінки, а стилі та
+            сценарій підключені з окремих спільних файлів.</p>
+        <h2>Навчальна форма</h2>
+        <p>Форма лише показує локальне повідомлення.
+            Вона нічого не надсилає й не зберігає.</p>
+        <form id="demoForm">
+            <label for="name">Умовне ім’я</label>
+            <input id="name" name="name" required maxlength="40">
+            <label for="message">Навчальне повідомлення</label>
+            <textarea id="message" name="message" required maxlength="300"></textarea>
+            <button type="submit">Перевірити форму</button>
+            <p id="formResult" role="status"></p>
+        </form>
+    </main>
+    <footer class="container">
+        <p>Демонстраційний навчальний проєкт</p>
+    </footer>
+</body>
+
+</html>
